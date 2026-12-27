@@ -74,7 +74,7 @@ All assets, including fonts, are local — the page renders fully offline with n
 | Contact form recipient | `mailto:` address in `setupForm()` in `js/main.js` |
 | Portrait and resume | `assets/profile.jpg` and `assets/Nisha_Yadav_Resume.pdf` |
 
-Note that the phone number (`4567893456`) and email (`nisha@gmail.com`) are placeholder contact details, and the three project links currently point to the GitHub profile rather than individual repositories.
+Note that the phone number (`8625870395`) and email (`nishalyadavy@gmail.com`) are placeholder contact details, and the three project links currently point to the GitHub profile rather than individual repositories.
 
 ## Contact
 
