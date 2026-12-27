@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nisha Yadav — MCA student and aspiring Software Engineer. Portfolio showcasing education, skills, and projects in web development and emerging technologies.">
+  <meta name="theme-color" content="#140917">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nisha Yadav | Aspiring Software Engineer">
+  <meta property="og:description" content="MCA student and aspiring Software Engineer. Explore my education, skills, projects and contact details.">
+  <title>Nisha Yadav | Aspiring Software Engineer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Nisha Yadav home">
+        <span class="brand-mark" aria-hidden="true">NY</span>
+        <span class="brand-name">Nisha Yadav</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-small btn-outline nav-resume" href="assets/Nisha_Yadav_Resume.pdf" download="Nisha_Yadav_Resume.pdf">Resume</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-label="Introduction">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span>Portfolio</span>
+          </p>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">NISHA <span class="text-olive">YADAV</span></h1>
+          <p class="hero-role">Computer Science Student <span class="role-sep" aria-hidden="true">|</span> Aspiring Software Engineer <span class="role-sep" aria-hidden="true">|</span> Web Developer</p>
+          <p class="hero-intro">Passionate about technology, software development and problem-solving. I am an MCA student with a strong foundation in computer science and hands-on experience in developing web applications, intelligent systems and practical technology solutions. I enjoy learning new technologies and transforming innovative ideas into meaningful digital experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+            <a class="btn btn-ghost" href="assets/Nisha_Yadav_Resume.pdf" download="Nisha_Yadav_Resume.pdf">
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v2h14v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-value">MCA</span>
+              <span class="meta-label">Pursuing</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-value">8.45</span>
+              <span class="meta-label">Current CGPA</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-value">03</span>
+              <span class="meta-label">Featured Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div class="portrait-accent portrait-accent--top" aria-hidden="true"></div>
+            <div class="portrait-accent portrait-accent--bottom" aria-hidden="true"></div>
+            <div class="portrait">
+              <img src="assets/profile.jpg" alt="Portrait of Nisha Yadav" width="480" height="600" class="portrait-img" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='assets/profile-placeholder.svg'">
+            </div>
+            <div class="portrait-note">
+              <span class="portrait-note-dot" aria-hidden="true"></span>
+              <span>Open to opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span class="scroll-hint-text">Scroll</span>
+        <span class="scroll-hint-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>About Me</span></p>
+            <h2 class="section-title" id="about-heading">Grounded in fundamentals.<br><span class="text-olive">Driven by curiosity.</span></h2>
+          </div>
+          <p class="section-lead">A dedicated computer science student building a strong foundation for a career in software engineering.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-body">
+            <p>I am Nisha Yadav, pursuing a Master of Computer Applications (MCA) with a strong academic foundation in computer science. My journey in technology is driven by a genuine curiosity about how software can solve real problems and improve everyday life.</p>
+            <p>I enjoy working across the spectrum of computing&mdash;from programming languages like C, C++, Java, Python and JavaScript to web technologies, databases and emerging fields such as Machine Learning and the Internet of Things. I find energy in learning new technologies and turning ideas into practical, meaningful digital experiences.</p>
+            <p>My career goal is to become a Software Engineer and contribute to building innovative, scalable and impactful software solutions that make a real difference.</p>
+            <div class="about-signature">
+              <span class="signature-name">Nisha Yadav</span>
+              <span class="signature-role">MCA Student &amp; Aspiring Software Engineer</span>
+            </div>
+          </div>
+          <div class="about-cards">
+            <div class="value-card">
+              <div class="value-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9 5 12l3 3m8-6 3 3-3 3M13 8l-2 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="value-title">Problem Solver</h3>
+                <p class="value-text">I enjoy breaking down complex challenges and crafting clear, logical solutions through code.</p>
+              </div>
+            </div>
+            <div class="value-card">
+              <div class="value-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 6.5V12l3.5 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3 class="value-title">Continuous Learner</h3>
+                <p class="value-text">Always exploring new technologies and strengthening my foundation in core computer science.</p>
+              </div>
+            </div>
+            <div class="value-card">
+              <div class="value-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 7 5 12l4.5 5M14.5 7 19 12l-4.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3 class="value-title">Practical Builder</h3>
+                <p class="value-text">I like turning ideas into working applications that are useful, thoughtful and well-crafted.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Education</span></p>
+          <h2 class="section-title" id="education-heading">Academic foundation</h2>
+          <p class="section-lead">A consistent academic record built on curiosity and commitment to computer science.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge">Current</span>
+                <span class="timeline-year">Pursuing</span>
+              </div>
+              <h3 class="timeline-degree">Pursuing Master of Computer Applications (MCA)</h3>
+              <p class="timeline-school">St. John College of Engineering and Management</p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2 8l10 5 8-4v5M6 10.5V14c0 1.657 2.686 3 6 3s6-1.343 6-3v-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Postgraduate
+                </span>
+                <span class="timeline-meta-item cgpa">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 17.77 6.2 20.87l1.1-6.47L2.6 9.82l6.5-.94L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  CGPA: <strong>8.45</strong>
+                </span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-badge timeline-badge-muted">Completed</span>
+              </div>
+              <h3 class="timeline-degree">Bachelor of Science in Computer Science (B.Sc. CS)</h3>
+              <p class="timeline-school">St. John College of Engineering and Management</p>
+              <div class="timeline-meta">
+                <span class="timeline-meta-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 2 8l10 5 8-4v5M6 10.5V14c0 1.657 2.686 3 6 3s6-1.343 6-3v-3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Undergraduate
+                </span>
+                <span class="timeline-meta-item cgpa">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 3 2.9 5.88 6.5.94-4.7 4.58 1.1 6.47L12 17.77 6.2 20.87l1.1-6.47L2.6 9.82l6.5-.94L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  CGPA: <strong>8.58</strong>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Technical Skills</span></p>
+            <h2 class="section-title" id="skills-heading">A well-rounded<br><span class="text-olive">technical toolkit.</span></h2>
+          </div>
+          <p class="section-lead">Technologies and core concepts I work with, built through coursework, practice and hands-on projects.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9 5 12l3 3m8-6 3 3-3 3M13 8l-2 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="skill-card-title">Programming Languages</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">C</li>
+              <li class="tag">C++</li>
+              <li class="tag">Java</li>
+              <li class="tag">Python</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9Z" stroke="currentColor" stroke-width="1.5"/><path d="m8 10 2 2-2 2m4 0h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <h3 class="skill-card-title">Web Development</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">React.js</li>
+              <li class="tag">Node.js</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7c0-1.657 3.134-3 7-3s7 1.343 7 3-3.134 3-7 3-7-1.343-7-3Z" stroke="currentColor" stroke-width="1.5"/><path d="M5 7v5c0 1.657 3.134 3 7 3s7-1.343 7-3V7" stroke="currentColor" stroke-width="1.5"/><path d="M5 12v5c0 1.657 3.134 3 7 3s7-1.343 7-3v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <h3 class="skill-card-title">Databases</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">MySQL</li>
+              <li class="tag">MongoDB</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.5 6.5 17.5 9.5 8 19l-4 1 1-4 9.5-9.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="m12.5 8.5 3 3" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <h3 class="skill-card-title">Developer Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">Visual Studio Code</li>
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 3H6.5A1.5 1.5 0 0 0 5 4.5v3A2.5 2.5 0 0 1 2.5 10 2.5 2.5 0 0 1 5 12.5v3A1.5 1.5 0 0 0 6.5 17H9m6-14h2.5A1.5 1.5 0 0 1 19 4.5v3a2.5 2.5 0 0 0 2.5 2.5A2.5 2.5 0 0 0 19 12.5v3a1.5 1.5 0 0 1-1.5 1.5H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <h3 class="skill-card-title">Core Computer Science</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">Data Structures &amp; Algorithms</li>
+              <li class="tag">OOP</li>
+              <li class="tag">DBMS</li>
+              <li class="tag">Operating Systems</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <span class="skill-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v2m0 14v2M4.22 5.22l1.42 1.42m12.72 10.72 1.42 1.42M3 12h2m14 0h2M4.22 18.78l1.42-1.42M18.36 6.64l1.42-1.42" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <h3 class="skill-card-title">Emerging Technologies</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="tag">Machine Learning</li>
+              <li class="tag">Internet of Things (IoT)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Featured Projects</span></p>
+            <h2 class="section-title" id="projects-heading">Ideas turned into<br><span class="text-olive">practical solutions.</span></h2>
+          </div>
+          <p class="section-lead">A selection of projects that reflect my interest in building meaningful, technology-driven applications.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/project-mental-health.svg" alt="Abstract illustration representing the Mental Health Care project" class="project-img" loading="lazy" width="800" height="560">
+              <div class="project-media-top">
+                <span class="project-index">01</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-label">Wellness &amp; Awareness</p>
+              <h3 class="project-title">Mental Health Care Project</h3>
+              <p class="project-desc">A technology-based project designed to support mental health awareness and provide accessible mental wellness resources.</p>
+              <div class="project-tags">
+                <span class="tag tag-sm">Mental Health Awareness</span>
+                <span class="tag tag-sm">Wellness Resources</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/nisha-ship-it-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Nisha Yadav for Mental Health Care Project">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5.5-3m11 5v-3.9c0-1.1.1-1.5-.5-2.1 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S17.1 2.3 15 3.7a13.4 13.4 0 0 0-6 0C6.9 2.3 5.9 2.6 5.9 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.5 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2.1V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/project-smart-farming.svg" alt="Abstract illustration representing the Smart Farming System with IoT project" class="project-img" loading="lazy" width="800" height="560">
+              <div class="project-media-top">
+                <span class="project-index">02</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-label">IoT &amp; Agriculture</p>
+              <h3 class="project-title">Smart Farming System with IoT</h3>
+              <p class="project-desc">An intelligent agriculture solution using IoT technology to improve farming efficiency through monitoring and smart automation.</p>
+              <div class="project-tags">
+                <span class="tag tag-sm">IoT Technology</span>
+                <span class="tag tag-sm">Monitoring</span>
+                <span class="tag tag-sm">Smart Automation</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/nisha-ship-it-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Nisha Yadav for Smart Farming System with IoT">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5.5-3m11 5v-3.9c0-1.1.1-1.5-.5-2.1 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S17.1 2.3 15 3.7a13.4 13.4 0 0 0-6 0C6.9 2.3 5.9 2.6 5.9 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.5 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2.1V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/project-smart-canteen.svg" alt="Abstract illustration representing the Smart Canteen project" class="project-img" loading="lazy" width="800" height="560">
+              <div class="project-media-top">
+                <span class="project-index">03</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-label">Operations &amp; Management</p>
+              <h3 class="project-title">Smart Canteen</h3>
+              <p class="project-desc">A smart canteen management solution designed to simplify food ordering and improve canteen operations.</p>
+              <div class="project-tags">
+                <span class="tag tag-sm">Food Ordering</span>
+                <span class="tag tag-sm">Canteen Operations</span>
+              </div>
+              <div class="project-footer">
+                <div class="project-links">
+                  <a class="project-link" href="https://github.com/nisha-ship-it-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Nisha Yadav for Smart Canteen">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5.5-3m11 5v-3.9c0-1.1.1-1.5-.5-2.1 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S17.1 2.3 15 3.7a13.4 13.4 0 0 0-6 0C6.9 2.3 5.9 2.6 5.9 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.5 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2.1V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-goals" id="goals" aria-labelledby="goals-heading">
+      <div class="container goals-layout">
+        <div class="goals-intro">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Career Goals</span></p>
+          <h2 class="section-title" id="goals-heading">Aiming to build software<br><span class="text-olive">that matters.</span></h2>
+          <p class="goals-text">My ambition is to become a Software Engineer and contribute to building innovative, scalable and impactful software solutions. I want to work in environments where I can apply my technical foundation, learn from experienced teams and grow into a developer who creates technology that genuinely helps people.</p>
+          <a class="btn btn-primary" href="#contact">
+            <span>Let's Connect</span>
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="goals-focus">
+          <p class="goals-focus-label">Areas of Interest</p>
+          <ul class="goals-list">
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 9 5 12l3 3m8-6 3 3-3 3M13 8l-2 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="goal-name">Software Engineering</span>
+            </li>
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h15A1.5 1.5 0 0 1 21 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 16.5v-9Z" stroke="currentColor" stroke-width="1.5"/><path d="m8 10 2 2-2 2m4 0h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="goal-name">Full-Stack Development</span>
+            </li>
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 7c0-1.657 3.134-3 7-3s7 1.343 7 3-3.134 3-7 3-7-1.343-7-3Z" stroke="currentColor" stroke-width="1.5"/><path d="M5 7v5c0 1.657 3.134 3 7 3s7-1.343 7-3V7M5 12v5c0 1.657 3.134 3 7 3s7-1.343 7-3v-5" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span class="goal-name">Database Management</span>
+            </li>
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9.5 3 8 9l-5 1.5L8 12l1.5 6 1.5-6 5-1.5-5-1.5L9.5 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M17.5 14 16.7 17.2 13.5 18l3.2.8.8 3.2.8-3.2 3.2-.8-3.2-.8-.8-3.2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="goal-name">Problem Solving</span>
+            </li>
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3a6 6 0 0 0-3.5 10.9c.4.3.5.7.5 1.1V16h6v-1c0-.4.1-.8.5-1.1A6 6 0 0 0 12 3Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 19h6m-5 2h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </span>
+              <span class="goal-name">Machine Learning</span>
+            </li>
+            <li class="goal-item">
+              <span class="goal-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7.5 12 3l8 4.5-8 4.5-8-4.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m4 12 8 4.5 8-4.5M4 16.5 12 21l8-4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="goal-name">Building Practical Technology Solutions</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>Contact</span></p>
+            <h2 class="section-title" id="contact-heading">Let's start a<br><span class="text-olive">conversation.</span></h2>
+          </div>
+          <p class="section-lead">I'm open to internship and software engineering opportunities. Feel free to reach out.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card">
+              <p class="contact-card-label">Contact Details</p>
+              <div class="contact-list">
+                <div class="contact-row">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 12a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm-6.5 8c0-3.314 2.91-6 6.5-6s6.5 2.686 6.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  </span>
+                  <div>
+                    <span class="contact-row-label">Name</span>
+                    <p class="contact-row-value">Nisha Yadav</p>
+                  </div>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.09 10a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <div>
+                    <span class="contact-row-label">Mobile</span>
+                    <p class="contact-row-value"><a class="contact-link" href="tel:4567893456">4567893456</a></p>
+                  </div>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="m22 7-9.4 6.5a1 1 0 0 1-1.2 0L2 7" stroke="currentColor" stroke-width="1.5"/></svg>
+                  </span>
+                  <div>
+                    <span class="contact-row-label">Email</span>
+                    <p class="contact-row-value"><a class="contact-link" href="mailto:nisha@gmail.com">nisha@gmail.com</a></p>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-socials">
+                <p class="contact-card-label">Profiles</p>
+                <div class="social-links">
+                  <a class="social-link" href="https://www.linkedin.com/in/nisha-yadav-7b5258411/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of Nisha Yadav">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9v9M6 6v.01M10 18v-5.5c0-1.5 1-2.5 2.5-2.5s2.5 1 2.5 2.5V18M10 9v9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>LinkedIn</span>
+                  </a>
+                  <a class="social-link" href="https://github.com/nisha-ship-it-cloud" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Nisha Yadav">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 19c-4 1.2-4-2.5-5.5-3m11 5v-3.9c0-1.1.1-1.5-.5-2.1 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2S17.1 2.3 15 3.7a13.4 13.4 0 0 0-6 0C6.9 2.3 5.9 2.6 5.9 2.6a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4.5 9c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2.1V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <p class="contact-availability">
+              <span class="availability-dot" aria-hidden="true"></span>
+              Available for internship and entry-level software engineering opportunities.
+            </p>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label class="field-label" for="name">Full Name</label>
+                  <input class="field-input" type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required aria-required="true" aria-describedby="err-name">
+                  <p class="field-error" id="err-name" role="status" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label class="field-label" for="email">Email Address</label>
+                  <input class="field-input" type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-required="true" aria-describedby="err-email">
+                  <p class="field-error" id="err-email" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label class="field-label" for="subject">Subject</label>
+                <input class="field-input" type="text" id="subject" name="subject" placeholder="How can I help?" required aria-required="true" aria-describedby="err-subject">
+                <p class="field-error" id="err-subject" role="status" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="message">Message</label>
+                <textarea class="field-input field-textarea" id="message" name="message" rows="5" placeholder="Write your message here..." required aria-required="true" aria-describedby="err-message"></textarea>
+                <p class="field-error" id="err-message" role="status" aria-live="polite"></p>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                  <span>Send Message</span>
+                  <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <p class="form-note">This will open your email app with the message ready to send.</p>
+              </div>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="footer-name">Nisha Yadav</p>
+          <p class="footer-role">Aspiring Software Engineer</p>
+          <p class="footer-tagline">Building thoughtful digital solutions with curiosity and care.</p>
+        </div>
+        <div class="footer-nav">
+          <p class="footer-heading">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-connect">
+          <p class="footer-heading">Connect</p>
+          <ul class="footer-contact">
+            <li><a href="mailto:nisha@gmail.com">nisha@gmail.com</a></li>
+            <li><a href="tel:4567893456">4567893456</a></li>
+            <li><a href="https://github.com/nisha-ship-it-cloud" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/nisha-yadav-7b5258411/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footer-year"></span> Nisha Yadav. All rights reserved.</p>
+        <a class="footer-top" href="#home" aria-label="Back to top">
+          <span>Back to top</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m0 0-5 5m5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
