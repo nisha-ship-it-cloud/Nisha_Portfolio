@@ -80,7 +80,7 @@ Note that the phone number (`8625870395`) and email (`nishalyadavy@gmail.com`) a
 
 - GitHub: https://github.com/nisha-ship-it-cloud
 - LinkedIn: https://www.linkedin.com/in/nisha-yadav-7b5258411/
-- Email: nisha@gmail.com
+- Email: nishalyadavygmail.com
 
 ## Notes & Deployment
 
