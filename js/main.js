@@ -210,7 +210,7 @@
       const messageBody = fields.message.value.trim();
       const subjectLine = `Portfolio inquiry: ${subject}`;
       const body = `Hello Nisha,\n\n${messageBody}\n\nFrom: ${name}\nEmail: ${email}`;
-      const mailto = `mailto:nisha@gmail.com?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(body)}`;
+      const mailto = `mailto:nishalyadavy@gmail.com?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(body)}`;
 
       window.location.href = mailto;
       if (feedback) feedback.textContent = 'Opening your email app with the message ready to send.';
