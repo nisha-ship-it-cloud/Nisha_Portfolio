@@ -6,7 +6,7 @@ A responsive, single-page personal portfolio for Nisha Yadav, an MCA student and
 
 - **Hero section** with introduction, quick stats (MCA, CGPA, featured projects), portrait, and resume download.
 - **About, Education & Skills** sections with a timeline of academic qualifications and six categorized skill cards.
-- **Featured Projects** showcasing Mental Health Care Project, Smart Farming System with IoT, and Smart Canteen.
+- **Featured Projects** showcasing MindCare — Interactive Mental Health Companion (full-stack Node.js/Express app), Smart Farming System with IoT, and Smart Canteen.
 - **Career Goals** and **Contact** sections with details, social profiles, and a validated contact form.
 - **Sticky navigation** with mobile menu (Escape, outside-click, and resize to close) and scroll spy updating `aria-current`.
 - **Scroll-reveal animations** via `IntersectionObserver`, automatically disabled for `prefers-reduced-motion`.
@@ -34,7 +34,7 @@ A responsive, single-page personal portfolio for Nisha Yadav, an MCA student and
     ├── profile.jpg                        # Portrait photo
     ├── profile-placeholder.svg            # Fallback portrait illustration
     ├── Nisha_Yadav_Resume.pdf             # Downloadable resume
-    ├── project-mental-health.svg          # Project illustration
+    ├── project-mental-health.svg          # MindCare project illustration
     ├── project-smart-farming.svg          # Project illustration
     └── project-smart-canteen.svg          # Project illustration
 ```
@@ -74,7 +74,7 @@ All assets, including fonts, are local — the page renders fully offline with n
 | Contact form recipient | `mailto:` address in `setupForm()` in `js/main.js` |
 | Portrait and resume | `assets/profile.jpg` and `assets/Nisha_Yadav_Resume.pdf` |
 
-Note that the three project links currently point to the GitHub profile rather than individual repositories.
+The MindCare project links to its repository at `https://github.com/nisha-ship-it-cloud/mindcare`. The Smart Farming and Smart Canteen project links currently point to the GitHub profile rather than individual repositories.
 
 ## Contact
 
